@@ -1,0 +1,60 @@
+CRITICAL - 2024-10-22 02:17:03 --> ErrorException: Undefined variable $top4_member
+[Method: GET, Route: data-member]
+in APPPATH\Views\data-member\index.php on line 49.
+ 1 APPPATH\Views\data-member\index.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $top4_member', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php', 49)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/index', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(270): view('data-member/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-22 02:17:21 --> ErrorException: Undefined variable $top4_member
+[Method: GET, Route: data-member]
+in APPPATH\Views\data-member\index.php on line 49.
+ 1 APPPATH\Views\data-member\index.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $top4_member', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php', 49)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/index', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(279): view('data-member/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-22 02:17:46 --> ErrorException: Undefined variable $members
+[Method: GET, Route: data-member]
+in APPPATH\Views\data-member\index.php on line 49.
+ 1 APPPATH\Views\data-member\index.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php', 49)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/index', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(279): view('data-member/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-22 02:18:32 --> ErrorException: Undefined variable $members
+[Method: GET, Route: data-member]
+in APPPATH\Views\data-member\index.php on line 49.
+ 1 APPPATH\Views\data-member\index.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php', 49)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/index', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(279): view('data-member/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')

@@ -1,0 +1,1369 @@
+CRITICAL - 2024-10-18 02:57:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('index')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:07:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: /]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('index')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:56:44 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:56:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:56:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:56:44 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:56:57 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:56:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:56:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:56:57 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:57:23 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:57:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:57:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:57:23 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:57:59 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:57:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:57:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:57:59 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:00 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:00 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:00 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:00 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:00 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:00 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:10 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:10 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:11 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:11 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:11 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:11 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:11 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:23 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:23 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 03:58:32 --> mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+CRITICAL - 2024-10-18 03:58:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+[Method: GET, Route: belajar-ekspor]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 03:58:32 --> [Caused by] mysqli_sql_exception: Table 'komunitas-ekspor.kategori_belajar_ekspor' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `kategori_belajar_ekspor`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kategori_belajar_ekspor`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kategori_belajar_ekspor`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\KomunitasEkspor.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->belajar_ekspor()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 06:01:25 --> ErrorException: Undefined variable $i
+[Method: GET, Route: data-buyers]
+in APPPATH\Views\data-buyers\index.php on line 66.
+ 1 APPPATH\Views\data-buyers\index.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $i', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-buyers\\index.php', 66)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-buyers\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-buyers/index', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(259): view('data-buyers/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_buyers()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 07:49:42 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`komunitas-ekspor`.`belajar_ekspor`, CONSTRAINT `belajar_ekspor_id_kategori_belajar_ekspor_foreign` FOREIGN KEY (`id_kategori_belajar_ekspor`) REFERENCES `kategori_belajar_ekspor` (`id_kategor) in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `be...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `be...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `be...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `be...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\BelajarEkspor.php(76): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\BelajarEkspor->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2024-10-18 07:49:50 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`komunitas-ekspor`.`belajar_ekspor`, CONSTRAINT `belajar_ekspor_id_kategori_belajar_ekspor_foreign` FOREIGN KEY (`id_kategori_belajar_ekspor`) REFERENCES `kategori_belajar_ekspor` (`id_kategor) in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `be...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `be...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `be...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `be...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\BelajarEkspor.php(76): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\BelajarEkspor->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-10-18 08:06:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "data-member/edit_profile.php"
+[Method: GET, Route: edit_profile]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('data-member/edit_profile.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/edit_profile', [], true)
+ 3 APPPATH\Controllers\KomunitasEkspor.php(264): view('data-member/edit_profile')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->edit_profile()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 08:08:54 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "data-member/edit_profile.php"
+[Method: GET, Route: edit_profile]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('data-member/edit_profile.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/edit_profile', [], true)
+ 3 APPPATH\Controllers\KomunitasEkspor.php(264): view('data-member/edit_profile')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->edit_profile()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 08:18:42 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`komunitas-ekspor`.`belajar_ekspor`, CONSTRAINT `belajar_ekspor_id_kategori_belajar_ekspor_foreign` FOREIGN KEY (`id_kategori_belajar_ekspor`) REFERENCES `kategori_belajar_ekspor` (`id_kategor) in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `be...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `be...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `be...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `be...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\BelajarEkspor.php(76): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\BelajarEkspor->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2024-10-18 09:50:04 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'komunitas-ekspo...', 3306, '', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(175): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(175): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#13 {main}
+CRITICAL - 2024-10-18 09:50:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: data-member]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `member`
+ORDER BY `popular_point` DESC
+ LIMIT 4', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(175): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-18 09:50:13 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'komunitas-ekspo...', 3306, '', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(175): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(175): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#13 {main}
+CRITICAL - 2024-10-18 09:50:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: data-member]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `member`
+ORDER BY `popular_point` DESC
+ LIMIT 4', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(175): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->data_member_visitor()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 09:51:02 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "data-member/edit_profile.php"
+[Method: GET, Route: edit-profile]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('data-member/edit_profile.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/edit_profile', [], true)
+ 3 APPPATH\Controllers\KomunitasEkspor.php(264): view('data-member/edit_profile')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->edit_profile()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-18 14:55:51 --> TypeError: is_nan(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: /]
+in APPPATH\Views\beranda\index.php on line 382.
+ 1 APPPATH\Views\beranda\index.php(382): is_nan('')
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\beranda\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('beranda/index', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(24): view('beranda/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')

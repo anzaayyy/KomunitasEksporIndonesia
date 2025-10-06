@@ -1,0 +1,300 @@
+ERROR - 2024-10-23 03:15:48 --> mysqli_sql_exception: Column count doesn't match value count at row 9 in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `me...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `me...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `me...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `me...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\MemberSeeder.php(716): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\MemberSeeder->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(16): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2024-10-23 03:17:04 --> mysqli_sql_exception: Duplicate entry '1' for key 'PRIMARY' in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `ka...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ka...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ka...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ka...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\KategoriBelajarEkspor.php(30): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\KategoriBelajarEkspor->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2024-10-23 03:18:24 --> mysqli_sql_exception: Column count doesn't match value count at row 9 in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `me...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `me...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `me...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `me...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\MemberSeeder.php(716): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\MemberSeeder->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(16): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2024-10-23 03:20:44 --> mysqli_sql_exception: Column count doesn't match value count at row 9 in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `me...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `me...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `me...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `me...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\MemberSeeder.php(320): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\MemberSeeder->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(16): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2024-10-23 03:21:51 --> mysqli_sql_exception: Column count doesn't match value count at row 9 in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `me...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `me...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `me...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `me...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\MemberSeeder.php(254): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\MemberSeeder->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(16): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+ERROR - 2024-10-23 03:23:54 --> mysqli_sql_exception: Column count doesn't match value count at row 9 in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `me...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `me...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `me...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `me...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\MemberSeeder.php(716): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\MemberSeeder->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(16): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-10-23 05:22:40 --> ErrorException: Undefined array key "email_perusahaan"
+[Method: GET, Route: id/detail-member/hermionegranger]
+in APPPATH\Views\data-member\detail.php on line 205.
+ 1 APPPATH\Views\data-member\detail.php(205): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "email_perusahaan"', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\detail.php', 205)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\detail.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/detail', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(384): view('data-member/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->detail_member('hermionegranger')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-23 05:35:35 --> mysqli_sql_exception: Duplicate entry '1' for key 'PRIMARY' in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `ka...', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ka...')
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ka...')
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1836): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ka...', NULL, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2225): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\KategoriBelajarEkspor.php(30): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\KategoriBelajarEkspor->run()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Database\Seeds\AllInOne.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\Seeder.php(147): App\Database\Seeds\AllInOne->run()
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Commands\Database\Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Seed->run(Array)
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(351): CodeIgniter\CLI\Console->run()
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2024-10-23 05:56:05 --> BadMethodCallException: Call to undefined method App\Models\Member::pluck
+[Method: GET, Route: id/pendaftaran]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\KomunitasEkspor.php(164): CodeIgniter\Model->__call('pluck', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->pendaftaran()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 06:07:37 --> ErrorException: Undefined array key "email_perusahaan"
+[Method: GET, Route: id/detail-member/hermionegranger]
+in APPPATH\Views\data-member\detail.php on line 205.
+ 1 APPPATH\Views\data-member\detail.php(205): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "email_perusahaan"', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\detail.php', 205)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\detail.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/detail', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(400): view('data-member/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->detail_member('hermionegranger')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 06:08:24 --> ErrorException: Undefined array key "email_perusahaan"
+[Method: GET, Route: id/detail-member/hermionegranger]
+in APPPATH\Views\data-member\detail.php on line 205.
+ 1 APPPATH\Views\data-member\detail.php(205): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "email_perusahaan"', 'C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\detail.php', 205)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\data-member\\detail.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('data-member/detail', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(400): view('data-member/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->detail_member('hermionegranger')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 07:59:47 --> ParseError: syntax error, unexpected token "}"
+[Method: GET, Route: kalkulator-ekspor]
+in APPPATH\Controllers\KomunitasEkspor.php on line 662.
+ 1 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\vendor\\composer/../../app\\Controllers\\KomunitasEkspor.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\KomunitasEkspor')
+ 3 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\KomunitasEkspor', true)
+ 4 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 07:59:50 --> ParseError: syntax error, unexpected token "}"
+[Method: GET, Route: id/]
+in APPPATH\Controllers\KomunitasEkspor.php on line 662.
+ 1 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\vendor\\composer/../../app\\Controllers\\KomunitasEkspor.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\KomunitasEkspor')
+ 3 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\KomunitasEkspor', true)
+ 4 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+ERROR - 2024-10-23 21:57:19 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'komunitas-ekspo...', 3306, '', 0)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(28): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->index()
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\app\Controllers\KomunitasEkspor.php(28): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->index()
+#7 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+#8 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\LENOVO\OneDrive\Documents\Elecomp\komunitas-ekspor\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Users\\LENOVO...')
+#13 {main}
+CRITICAL - 2024-10-23 21:57:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: id/]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `member`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(28): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 22:11:30 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: mpm]
+in APPPATH\Views\mpm\mpm.php on line 308.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('mpm/mpm', [], true)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(697): view('mpm/mpm', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->mpm()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 22:12:19 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: mpm]
+in APPPATH\Views\mpm\mpm.php on line 308.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('mpm/mpm', [], true)
+ 4 APPPATH\Controllers\KomunitasEkspor.php(697): view('mpm/mpm', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->mpm()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
+CRITICAL - 2024-10-23 22:33:26 --> TypeError: mktime(): Argument #4 ($month) must be of type ?int, string given
+[Method: GET, Route: mpm]
+in APPPATH\Views\mpm\mpm.php on line 333.
+ 1 APPPATH\Views\mpm\mpm.php(333): mktime(0, 0, 0, 'Desember', 10)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\app\\Views\\mpm\\mpm.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('mpm/mpm', [], true)
+ 5 APPPATH\Controllers\KomunitasEkspor.php(710): view('mpm/mpm', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\KomunitasEkspor->mpm()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\KomunitasEkspor))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\LENOVO\\OneDrive\\Documents\\Elecomp\\komunitas-ekspor\\public\\index.php')
